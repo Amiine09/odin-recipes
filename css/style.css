@@ -1,0 +1,60 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: lightblue;
+}
+.homepage{
+    margin: 16px auto;
+    padding: 10px;
+    text-align: center;
+   background-color:darkolivegreen;
+    color:bisque;
+
+}
+.li{ 
+    font-size: large;
+    background-color:darkolivegreen;
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+    color: bisque;
+}
+.lasagnah1,.pico{
+    background-color: darkorange;
+    text-align: center;
+    padding: 15px;
+    margin: 16px;
+    color:bisque
+}
+.ullasagna{ text-align: center;
+    background-color: gray;
+    box-sizing: border-box;
+    height: 80px;
+    width:200px;
+    padding: 27px;
+    margin: 16px auto;
+
+
+}
+.steakh1,.pico2{
+     background-color: brown;
+    text-align: center;
+    padding: 15px;
+    margin: 16px;
+    color:bisque
+}
+.h3steak{
+       background-color: gray;
+    box-sizing: border-box;
+    height: 80px;
+    width:200px;
+    padding: 27px;
+    margin: 16px auto;
+
+}
+.omletteh{
+    background-color: darkgoldenrod;
+    text-align: center;
+    padding: 15px;
+    margin: 16px;
+    color:bisque
+}
